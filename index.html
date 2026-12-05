@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakshmi Prabha K | Student & Aspiring Web Developer</title>
+  <meta name="description" content="Portfolio of Lakshmi Prabha K, B.Tech CSBS student at Ramco Institute of Technology and aspiring web developer." />
+
+  <!-- Google Fonts: an elegant serif for headings + a clean sans for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Preloader (shows for a moment while the page loads) ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">L<span>P</span></div>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- ===== Scroll progress line at the very top ===== -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===== Soft glow that follows the mouse (desktop only) ===== -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===== Animated background layers ===== -->
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <span class="blob blob-4"></span>
+  </div>
+  <!-- Constellation of glowing particles that connect and react to the mouse -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <!-- Fine grain texture for a warm, filmic feel -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================== NAVIGATION BAR ===================== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">L<span>P</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Light / dark mode toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode">
+        <span class="icon-sun">☀</span>
+        <span class="icon-moon">☾</span>
+      </button>
+      <!-- Hamburger (mobile only) -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== 1. HOME ===================== -->
+    <section class="hero" id="home">
+      <!-- Decorative floating shapes -->
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape ring r1"></span>
+        <span class="shape ring r2"></span>
+        <span class="shape spark s1">✦</span>
+        <span class="shape spark s2">✧</span>
+        <span class="shape spark s3">✦</span>
+        <span class="shape dot d1"></span>
+        <span class="shape dot d2"></span>
+        <span class="shape bean b1"></span>
+        <span class="shape bean b2"></span>
+      </div>
+
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <!-- The name is split into letters by script.js for the reveal animation -->
+        <h1 class="hero-name" id="heroName">Lakshmi Prabha K</h1>
+        <h2 class="hero-title">Student &amp; Aspiring Web Developer</h2>
+        <!-- Rotating words — edit the ROTATING_WORDS list in script.js -->
+        <p class="hero-rotator">Exploring <span class="rotator" id="rotator"></span><span class="caret">|</span></p>
+        <p class="hero-intro">
+          A B.Tech Computer Science and Business Systems student who loves turning ideas into
+          clean, thoughtful and creative digital experiences.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="assets/resume.pdf" class="btn btn-outline" target="_blank" rel="noopener" download>Download Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <span class="frame-ring"></span>
+          <!-- If profile.jpg is missing, a soft placeholder with initials is shown instead -->
+          <img src="assets/profile.jpg" alt="Lakshmi Prabha K" onerror="this.parentElement.classList.add('no-img')" />
+          <span class="photo-fallback">LP</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ===================== STATS STRIP (numbers count up) ===================== -->
+    <div class="stats reveal">
+      <div class="stat"><span class="stat-num" data-count="2" data-suffix="+">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">Internships</span></div>
+      <div class="stat"><span class="stat-num" data-count="4">0</span><span class="stat-label">Certifications</span></div>
+      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Languages</span></div>
+    </div>
+
+    <!-- ===================== 2. ABOUT ME ===================== -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="section-tag">01 — Who I Am</span>
+        <h2 class="section-title">About <em>Me</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-card">
+            <img src="assets/profile-square.jpg" alt="Lakshmi Prabha K" onerror="this.parentElement.classList.add('no-img')" />
+            <span class="photo-fallback">LP</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <p>
+            I am <strong>Lakshmi Prabha K</strong>, a third-year B.Tech Computer Science and Business Systems
+            student at Ramco Institute of Technology, currently in my sixth semester.
+          </p>
+          <p>
+            As a student and aspiring web developer, I am interested in programming, web technologies,
+            databases and creative digital solutions. I enjoy learning new technologies, building projects
+            and sharpening my technical skills through hands-on experience.
+          </p>
+          <div class="about-facts">
+            <div><span>Degree</span>B.Tech – CSBS</div>
+            <div><span>Year</span>Third Year</div>
+            <div><span>Semester</span>Sixth</div>
+            <div><span>College</span>Ramco Institute of Technology</div>
+            <div><span>Languages</span>English, Tamil, Telugu</div>
+            <div><span>Strengths</span>Analytical Thinking, Teamwork, Problem-Solving</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="section-head reveal">
+        <span class="section-tag">02 — Learning Journey</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="edu-grid">
+        <!-- College card -->
+        <article class="edu-card reveal">
+          <div class="edu-img">
+            <img src="assets/college.webp" alt="Ramco Institute of Technology" onerror="this.parentElement.classList.add('no-img')" />
+            <span class="img-fallback">Ramco Institute of Technology</span>
+            <span class="edu-badge">Current</span>
+          </div>
+          <div class="edu-body">
+            <h3>Ramco Institute of Technology</h3>
+            <p class="edu-location">Rajapalayam, Tamil Nadu</p>
+            <p class="edu-degree">B.Tech – Computer Science and Business Systems (CSBS)</p>
+            <ul class="edu-meta">
+              <li><span>Year</span>Third Year</li>
+              <li><span>Semester</span>Sixth Semester</li>
+              <li><span>Expected</span>May 2028</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- School card -->
+        <article class="edu-card reveal">
+          <div class="edu-img">
+            <img src="assets/school.jpg" alt="Southside Matric. Hr. Sec. School" onerror="this.parentElement.classList.add('no-img')" />
+            <span class="img-fallback">Southside Matric. Hr. Sec. School</span>
+          </div>
+          <div class="edu-body">
+            <h3>Southside Matric. Hr. Sec. School</h3>
+            <p class="edu-degree">School Education · State Board</p>
+            <ul class="edu-meta">
+              <li><span>HSC</span>2023</li>
+              <li><span>SSLC</span>2021</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== 4. TECHNICAL SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="section-tag">03 — My Toolkit</span>
+        <h2 class="section-title">Technical <em>Skills</em></h2>
+      </div>
+      <!-- Filled from the SKILLS list in script.js -->
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <!-- ===================== SCROLLING SKILLS RIBBON ===================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ===================== 5. PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="section-tag">04 — What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <!-- Filled from the PROJECTS list in script.js -->
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- ===================== 6. INTERNSHIPS / EXPERIENCE ===================== -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <span class="section-tag">05 — Professional Experience</span>
+        <h2 class="section-title">Internships</h2>
+      </div>
+      <!-- Filled from the INTERNSHIPS list in script.js -->
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- ===================== 7. CERTIFICATIONS ===================== -->
+    <section class="section" id="certifications">
+      <div class="section-head reveal">
+        <span class="section-tag">06 — Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <!-- Filled from the CERTIFICATES list in script.js -->
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <!-- ===================== 8. ACHIEVEMENTS & ACTIVITIES ===================== -->
+    <section class="section" id="activities">
+      <div class="section-head reveal">
+        <span class="section-tag">07 — Beyond the Classroom</span>
+        <h2 class="section-title">Achievements <em>&amp;</em> Activities</h2>
+      </div>
+      <!-- Filled from the ACTIVITIES list in script.js -->
+      <div class="activity-grid" id="activityGrid"></div>
+    </section>
+
+    <!-- ===================== RESUME BANNER ===================== -->
+    <section class="resume-banner reveal">
+      <h3>Want the full picture?</h3>
+      <p>Download my résumé for a complete overview of my education, skills and experience.</p>
+      <a href="assets/resume.pdf" class="btn btn-primary btn-glow" target="_blank" rel="noopener" download>
+        Download Resume ↓
+      </a>
+    </section>
+
+    <!-- ===================== 9. CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="section-head reveal">
+        <span class="section-tag">08 — Say Hello</span>
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+      </div>
+
+      <div class="contact-wrap reveal">
+        <p class="contact-intro">
+          I'm always happy to talk about web development, projects or learning opportunities.
+          Feel free to reach out!
+        </p>
+        <!-- Filled from the CONTACT object in script.js -->
+        <div class="contact-cards" id="contactCards"></div>
+        <a href="#" class="btn btn-primary btn-glow" id="connectBtn">Let's Connect ✦</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed &amp; built by <strong>Lakshmi Prabha K</strong> · <span id="year"></span></p>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
