@@ -68,7 +68,7 @@ const INTERNSHIPS = [
       "Completed an offline internship in Cybersecurity.",
       "Gained practical exposure to security concepts and risk assessment.",
     ],
-    certificate: "assets/internship-cybersecurity-adventure.pdf",
+    certificate: "internship-cybersecurity-adventure.pdf",
   },
   {
     company: "Techvolt Software Pvt Ltd, Coimbatore",
@@ -78,7 +78,7 @@ const INTERNSHIPS = [
       "Completed an internship in Data Science with Machine Learning.",
       "Gained practical exposure to data analysis and machine learning concepts.",
     ],
-    certificate: "assets/internship-data-science-techvolt.pdf",
+    certificate: "internship-data-science-techvolt.pdf",
   },
 ];
 
@@ -90,26 +90,26 @@ const CERTIFICATES = [
     title: "Ethical Hacker",
     issuer: "Cisco Networking Academy",
     date: "08 Aug 2026",
-    file: "assets/cert-ethical-hacker-cisco.pdf",
-    extra: { label: "Course Completion", file: "assets/cert-ethical-hacker-cisco-course.pdf" },
+    file: "cert-ethical-hacker-cisco.pdf",
+    extra: { label: "Course Completion", file: "cert-ethical-hacker-cisco-course.pdf" },
   },
   {
     title: "MongoDB Overview: Core Concepts and Architecture",
     issuer: "MongoDB",
     date: "08 Aug 2026",
-    file: "assets/cert-mongodb-overview.pdf",
+    file: "cert-mongodb-overview.pdf",
   },
   {
     title: "Developing and Deploying Software in the Cloud",
     issuer: "IBM SkillsBuild",
     date: "08 Aug 2026",
-    file: "assets/cert-ibm-cloud-software.pdf",
+    file: "cert-ibm-cloud-software.pdf",
   },
   {
     title: "GenAI in Data Analytics",
     issuer: "Meta · Coursera",
     date: "22 Nov 2025",
-    file: "assets/cert-genai-data-analytics-meta.pdf",
+    file: "cert-genai-data-analytics-meta.pdf",
   },
 ];
 
